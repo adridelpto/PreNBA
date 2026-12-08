@@ -1,83 +1,4 @@
 fecha,jugador,equipo,rival,min_real,pts_proy,reb_proy,ast_proy,tri_proy,pts_real,reb_real,ast_real,tri_real
-2026-12-03,Payton Pritchard,BOS,CHA,26,14.3,3.3,4.1,2.7,16,3,5,2
-2026-12-03,Baylor Scheierman,BOS,CHA,16,5.6,3.1,1.4,1.3,2,3,0,0
-2026-12-03,Hugo Gonzalez,BOS,CHA,10,4.9,3.4,0.8,0.7,3,1,2,1
-2026-12-03,Franz Wagner,ORL,DAL,37,24.0,6.3,5.6,1.6,26,12,6,1
-2026-12-03,Wendell Carter Jr.,ORL,DAL,35,12.8,8.5,2.2,1.0,7,9,2,0
-2026-12-03,Goga Bitadze,ORL,DAL,18,6.6,5.8,1.6,0.1,5,1,0,0
-2026-12-03,Desmond Bane,ORL,DAL,36,19.3,4.6,4.3,2.4,22,2,2,7
-2026-12-03,Jalen Suggs,ORL,DAL,23,13.9,4.4,5.3,2.1,4,3,4,1
-2026-12-03,Tristan da Silva,ORL,DAL,31,11.6,4.2,1.9,2.0,23,8,1,7
-2026-12-03,Nikola Vucevic,ORL,DAL,15,8.8,5.0,1.9,0.9,6,1,0,0
-2026-12-03,Kevin Porter Jr.,ORL,DAL,13,17.2,5.7,6.8,1.3,0,5,3,0
-2026-12-03,Anthony Black,ORL,DAL,32,14.6,4.2,4.3,1.5,11,8,8,0
-2026-12-03,Daniel Gafford,DAL,ORL,33,10.8,6.6,1.6,0.1,5,8,0,0
-2026-12-03,P.J. Washington,DAL,ORL,44,11.9,5.8,1.6,1.4,19,8,0,4
-2026-12-03,Cooper Flagg,DAL,ORL,40,21.8,6.3,5.2,1.3,28,8,10,1
-2026-12-03,Zaccharie Risacher,DAL,ORL,22,11.2,4.2,1.4,1.6,6,2,0,0
-2026-12-03,Kyrie Irving,DAL,ORL,37,20.2,3.8,4.3,2.8,15,5,6,0
-2026-12-03,Naji Marshall,DAL,ORL,19,11.3,3.4,2.7,0.8,4,5,2,0
-2026-12-03,Morez Johnson Jr.,DAL,ORL,15,7.5,4.7,1.8,0.5,10,3,1,0
-2026-12-03,Max Christie,DAL,ORL,16,6.9,2.0,1.2,1.3,7,0,0,1
-2026-12-03,Walter Clayton Jr.,DAL,ORL,12,7.3,2.1,3.6,1.1,2,2,1,0
-2026-12-03,OG Anunoby,NY,MIL,37,18.3,5.6,2.3,2.5,20,12,7,3
-2026-12-03,James Wiseman,NY,MIL,19,5.1,3.5,0.8,0.3,6,3,1,0
-2026-12-03,Josh Hart,NY,MIL,35,12.3,8.4,5.2,1.5,17,5,3,5
-2026-12-03,Mikal Bridges,NY,MIL,35,14.1,3.7,3.4,1.9,16,3,2,4
-2026-12-03,Jalen Brunson,NY,MIL,38,26.6,3.4,6.8,2.8,13,3,9,1
-2026-12-03,Mohamed Diawara,NY,MIL,18,3.3,1.4,0.8,0.6,12,3,1,4
-2026-12-03,Landry Shamet,NY,MIL,28,12.5,2.6,2.0,2.8,11,3,3,2
-2026-12-03,Jose Alvarado,NY,MIL,10,6.2,1.9,2.6,1.2,0,1,2,0
-2026-12-03,Miles McBride,NY,MIL,20,6.5,1.5,1.5,1.5,8,4,2,2
-2026-12-03,Kyle Kuzma,MIL,NY,30,13.7,5.1,2.6,1.5,23,8,4,3
-2026-12-03,Jaime Jaquez Jr.,MIL,NY,21,13.8,5.0,3.9,1.0,4,3,3,0
-2026-12-03,Kel'el Ware,MIL,NY,30,10.7,8.2,1.0,1.0,18,13,2,0
-2026-12-03,Tyler Herro,MIL,NY,35,22.0,4.9,4.8,3.0,19,5,7,3
-2026-12-03,Ryan Rollins,MIL,NY,33,13.2,4.0,4.4,2.0,13,0,6,3
-2026-12-03,Pete Nance,MIL,NY,18,6.0,2.8,1.3,1.1,8,5,2,2
-2026-12-03,Ousmane Dieng,MIL,NY,23,7.1,3.0,2.2,1.1,7,3,4,1
-2026-12-03,Nate Ament,MIL,NY,10,6.9,3.2,0.9,0.9,0,1,0,0
-2026-12-03,AJ Green,MIL,NY,20,5.0,1.4,1.0,1.4,12,4,2,4
-2026-12-03,Brayden Burries,MIL,NY,19,12.0,5.6,2.7,1.2,10,9,1,1
-2026-12-03,Jake LaRavia,LAL,NO,19,9.3,4.8,2.3,1.1,2,4,2,0
-2026-12-03,Walker Kessler,LAL,NO,32,14.1,12.1,2.1,0.3,11,10,0,0
-2026-12-03,Matisse Thybulle,LAL,NO,11,8.8,3.0,1.4,1.7,2,1,0,0
-2026-12-03,Luka Doncic,LAL,NO,38,34.3,7.7,8.2,4.0,45,12,11,7
-2026-12-03,Austin Reaves,LAL,NO,38,23.5,4.6,5.6,2.5,19,4,4,2
-2026-12-03,Sandro Mamukelashvili,LAL,NO,17,10.1,4.4,1.7,1.3,7,2,1,1
-2026-12-03,Ziaire Williams,LAL,NO,25,9.3,2.8,1.2,1.4,20,4,1,5
-2026-12-03,Collin Sexton,LAL,NO,12,11.2,1.8,2.4,1.1,9,3,2,0
-2026-12-03,Quentin Grimes,LAL,NO,32,13.6,3.7,3.2,1.8,14,2,4,2
-2026-12-03,Zion Williamson,NO,LAL,35,24.4,6.6,3.9,0.2,18,5,5,0
-2026-12-03,Trey Murphy III,NO,LAL,35,19.1,5.0,3.4,2.9,21,6,3,3
-2026-12-03,Yves Missi,NO,LAL,17,7.3,7.1,1.5,0.1,2,9,1,0
-2026-12-03,Bryce McGowens,NO,LAL,31,6.3,1.7,1.2,0.7,22,6,3,3
-2026-12-03,Jeremiah Fears,NO,LAL,34,17.9,4.8,4.9,1.5,20,7,10,0
-2026-12-03,Saddiq Bey,NO,LAL,32,16.7,5.2,2.6,2.1,20,4,3,3
-2026-12-03,Trendon Watford,NO,LAL,18,8.2,3.7,2.6,0.4,2,4,1,0
-2026-12-03,Derik Queen,NO,LAL,20,11.4,6.6,3.1,0.4,12,10,1,0
-2026-12-03,Jordan Poole,NO,LAL,19,14.5,2.2,3.3,2.5,6,0,2,1
-2026-12-03,Julius Randle,BKN,OKC,37,21.2,7.1,4.9,1.7,18,5,7,0
-2026-12-03,Michael Porter Jr.,BKN,OKC,41,21.1,7.3,2.5,3.4,35,7,2,6
-2026-12-03,Danny Wolf,BKN,OKC,27,9.4,5.2,2.3,1.6,11,11,1,2
-2026-12-03,Day'Ron Sharpe,BKN,OKC,28,11.3,8.8,3.3,0.4,8,3,8,0
-2026-12-03,Mikel Brown Jr.,BKN,OKC,29,12.6,2.6,3.7,2.2,24,6,3,5
-2026-12-03,Noah Clowney,BKN,OKC,27,9.7,3.8,1.3,1.8,12,6,2,2
-2026-12-03,Keon Ellis,BKN,OKC,24,6.3,2.0,1.2,1.4,8,4,2,2
-2026-12-03,Egor Demin,BKN,OKC,18,9.6,2.8,2.8,2.2,3,1,6,1
-2026-12-03,Isaiah Hartenstein,OKC,BKN,26,10.8,10.6,4.2,0.1,2,11,3,0
-2026-12-03,Kenrich Williams,OKC,BKN,23,9.7,4.6,2.0,1.5,10,1,1,3
-2026-12-03,Shai Gilgeous-Alexander,OKC,BKN,36,34.2,4.6,6.6,2.2,33,7,8,2
-2026-12-03,Ajay Mitchell,OKC,BKN,31,16.7,3.8,4.1,1.3,13,2,4,1
-2026-12-03,Bennett Stirtz,OKC,BKN,20,9.8,2.2,2.0,2.0,6,2,1,0
-2026-12-03,Aday Mara,OKC,BKN,21,11.8,7.0,2.3,0.4,12,8,2,0
-2026-12-03,Alex Caruso,OKC,BKN,27,7.9,3.1,2.5,1.3,19,4,4,2
-2026-12-03,Micah Peavy,OKC,BKN,17,6.4,3.3,1.3,0.8,0,5,1,0
-2026-12-03,Jared McCain,OKC,BKN,27,15.1,3.4,2.2,2.5,12,0,1,2
-2026-12-03,Nique Clifford,OKC,BKN,11,5.0,2.1,1.3,0.6,2,5,1,0
-2026-12-03,Pascal Siakam,IND,ATL,33,21.3,6.4,3.5,1.5,24,8,2,3
-2026-12-03,Ivica Zubac,IND,ATL,19,13.0,10.3,2.2,0.1,12,4,2,0
-2026-12-03,Andrew Nembhard,IND,ATL,35,15.1,3.2,7.1,1.6,10,2,12,2
 2026-12-03,Aaron Nesmith,IND,ATL,32,13.1,4.3,2.0,1.9,16,4,3,2
 2026-12-03,Braden Smith,IND,ATL,26,6.2,2.1,2.9,0.6,8,4,11,2
 2026-12-03,Obi Toppin,IND,ATL,16,11.4,4.4,1.9,1.4,8,2,3,2
@@ -399,3 +320,82 @@ fecha,jugador,equipo,rival,min_real,pts_proy,reb_proy,ast_proy,tri_proy,pts_real
 2026-12-07,DeMar DeRozan,DEN,SAC,30,11.4,1.9,2.4,0.4,19,5,2,0
 2026-12-07,Julian Strawther,DEN,SAC,14,9.2,2.4,1.4,1.3,7,6,2,2
 2026-12-07,Ryan Nembhard,DEN,SAC,17,5.0,1.6,3.4,0.6,11,1,3,1
+2026-12-08,Bobby Portis,MIA,IND,17,9.0,4.9,1.2,1.3,11,6,0,1
+2026-12-08,Bam Adebayo,MIA,IND,34,20.6,10.4,3.8,1.5,20,1,1,1
+2026-12-08,Klay Thompson,MIA,IND,19,14.6,2.8,2.0,3.6,6,1,4,0
+2026-12-08,Davion Mitchell,MIA,IND,34,13.4,3.3,7.9,1.9,11,2,8,1
+2026-12-08,Pelle Larsson,MIA,IND,29,11.3,3.6,3.2,1.1,14,6,2,0
+2026-12-08,Andrew Wiggins,MIA,IND,21,11.7,3.5,1.9,1.6,10,5,2,2
+2026-12-08,Simone Fontecchio,MIA,IND,17,5.7,2.3,0.9,1.1,10,3,1,2
+2026-12-08,Myron Gardner,MIA,IND,15,4.1,2.5,1.0,0.6,6,4,0,0
+2026-12-08,Nikola Jovic,MIA,IND,27,5.1,2.3,1.5,0.7,12,5,9,2
+2026-12-08,Ryan Conwell,MIA,IND,20,8.7,2.6,1.8,1.6,8,3,1,2
+2026-12-08,Pascal Siakam,IND,MIA,25,22.1,6.3,3.7,1.7,22,1,4,3
+2026-12-08,Ivica Zubac,IND,MIA,24,12.7,9.5,2.1,0.1,16,12,4,0
+2026-12-08,Andrew Nembhard,IND,MIA,27,15.8,3.1,7.6,1.8,5,2,6,1
+2026-12-08,Aaron Nesmith,IND,MIA,30,13.8,4.3,2.2,2.2,17,2,4,2
+2026-12-08,Tyrese Haliburton,IND,MIA,21,17.2,3.5,8.2,2.7,33,3,4,6
+2026-12-08,Larry Nance Jr.,IND,MIA,19,3.9,2.2,0.8,0.6,7,4,1,1
+2026-12-08,Obi Toppin,IND,MIA,24,11.3,4.1,1.9,1.5,13,6,1,2
+2026-12-08,T.J. McConnell,IND,MIA,17,8.1,2.1,4.2,0.3,5,1,6,1
+2026-12-08,Kelly Oubre Jr.,IND,MIA,32,12.5,4.3,1.5,1.4,16,5,1,4
+2026-12-08,Moussa Diabate,CHA,TOR,31,10.1,10.2,2.2,0.1,19,11,2,0
+2026-12-08,Brandon Miller,CHA,TOR,29,20.9,4.8,3.3,3.0,18,4,2,2
+2026-12-08,Naz Reid,CHA,TOR,40,17.4,7.5,2.7,2.4,24,14,1,3
+2026-12-08,Grayson Allen,CHA,TOR,35,14.3,3.1,3.1,2.7,13,4,3,2
+2026-12-08,Coby White,CHA,TOR,31,17.6,3.2,3.8,2.2,20,2,3,4
+2026-12-08,Grant Williams,CHA,TOR,19,8.3,3.9,1.6,1.4,0,4,1,0
+2026-12-08,Ryan Kalkbrenner,CHA,TOR,11,5.9,4.3,0.9,0.1,0,2,2,0
+2026-12-08,Dennis Schroder,CHA,TOR,16,12.7,3.1,5.3,1.3,8,2,1,1
+2026-12-08,Sion James,CHA,TOR,13,5.6,3.5,2.1,0.9,4,2,0,0
+2026-12-08,Scottie Barnes,TOR,CHA,39,21.2,7.5,6.1,1.2,54,7,7,1
+2026-12-08,Allen Graves,TOR,CHA,20,10.0,4.7,1.5,1.5,0,4,0,0
+2026-12-08,Jakob Poeltl,TOR,CHA,34,12.0,7.6,2.3,0.1,18,10,2,0
+2026-12-08,Immanuel Quickley,TOR,CHA,32,17.5,3.9,6.3,2.9,8,4,10,1
+2026-12-08,Ja'Kobe Walter,TOR,CHA,30,11.4,3.7,2.0,2.3,5,4,1,1
+2026-12-08,Jamison Battle,TOR,CHA,25,8.7,3.0,0.9,1.9,14,5,2,3
+2026-12-08,Collin Murray-Boyles,TOR,CHA,14,8.9,4.6,1.8,0.4,6,4,2,1
+2026-12-08,Jamal Shead,TOR,CHA,26,7.7,1.8,5.5,1.2,3,3,8,0
+2026-12-08,Alijah Martin,TOR,CHA,19,5.2,1.9,1.0,0.7,9,1,1,0
+2026-12-08,Julius Randle,BKN,CHI,31,22.7,7.2,5.3,1.5,24,8,4,2
+2026-12-08,Michael Porter Jr.,BKN,CHI,32,23.5,7.6,2.8,3.1,21,6,1,5
+2026-12-08,Danny Wolf,BKN,CHI,26,10.2,5.5,2.4,1.5,22,10,4,6
+2026-12-08,Day'Ron Sharpe,BKN,CHI,28,12.1,8.9,3.6,0.3,4,9,5,0
+2026-12-08,Mikel Brown Jr.,BKN,CHI,29,14.0,2.8,3.9,2.1,12,1,3,2
+2026-12-08,Grant Nelson,BKN,CHI,15,5.6,3.4,1.9,0.4,6,3,3,0
+2026-12-08,Noah Clowney,BKN,CHI,27,10.4,4.0,1.4,1.6,9,4,1,0
+2026-12-08,Keon Ellis,BKN,CHI,18,7.1,2.2,1.4,1.3,9,0,0,1
+2026-12-08,Egor Demin,BKN,CHI,20,9.7,2.7,2.9,1.8,6,3,3,0
+2026-12-08,Jalen Smith,CHI,BKN,18,15.0,8.6,2.1,2.2,2,5,1,0
+2026-12-08,Isaac Okoro,CHI,BKN,19,8.7,2.7,1.7,1.2,1,4,2,0
+2026-12-08,Matas Buzelis,CHI,BKN,21,16.9,5.6,2.1,2.3,8,4,3,2
+2026-12-08,Buddy Hield,CHI,BKN,16,12.3,3.5,2.2,2.6,11,1,0,3
+2026-12-08,Tre Jones,CHI,BKN,24,11.9,2.7,4.7,0.5,10,5,6,0
+2026-12-08,Zach Collins,CHI,BKN,12,5.4,3.1,1.4,0.5,7,1,0,1
+2026-12-08,Patrick Williams,CHI,BKN,18,6.8,2.7,1.4,1.2,5,1,2,1
+2026-12-08,Leonard Miller,CHI,BKN,12,4.8,2.3,0.7,0.4,2,2,1,0
+2026-12-08,Noa Essengue,CHI,BKN,19,6.3,2.9,0.9,0.7,6,3,1,2
+2026-12-08,Nic Claxton,CHI,BKN,18,8.8,5.0,2.4,0.1,11,3,0,0
+2026-12-08,Jordan Hawkins,CHI,BKN,12,8.2,2.3,1.2,1.5,3,1,3,0
+2026-12-08,Dailyn Swain,CHI,BKN,24,2.9,1.1,0.7,0.3,12,2,3,2
+2026-12-08,Jaylin Sellers,CHI,BKN,26,4.6,1.3,1.3,0.8,13,0,3,3
+2026-12-08,Draymond Green,GS,NO,26,7.8,5.2,5.3,1.2,5,10,9,0
+2026-12-08,Gui Santos,GS,NO,22,8.4,3.9,2.1,1.0,13,8,1,2
+2026-12-08,Yaxel Lendeborg,GS,NO,26,20.4,7.6,3.8,2.0,8,9,4,0
+2026-12-08,Stephen Curry,GS,NO,31,22.2,3.4,4.3,3.6,47,2,3,9
+2026-12-08,Brandin Podziemski,GS,NO,37,17.2,6.0,4.4,2.4,12,9,1,3
+2026-12-08,Georges Niang,GS,NO,25,7.4,2.6,1.2,1.4,2,4,0,0
+2026-12-08,Charles Bassey,GS,NO,18,10.9,7.4,1.3,0.2,14,11,1,0
+2026-12-08,De'Anthony Melton,GS,NO,22,13.1,4.0,3.2,2.0,6,5,3,0
+2026-12-08,Brandon Williams,GS,NO,15,8.4,1.9,2.3,0.4,13,1,1,0
+2026-12-08,Herbert Jones,NO,GS,15,8.4,3.4,2.6,1.3,3,3,1,1
+2026-12-08,Zion Williamson,NO,GS,32,24.6,6.8,4.1,0.2,29,9,3,2
+2026-12-08,Trey Murphy III,NO,GS,30,19.5,5.2,3.6,2.9,12,2,2,1
+2026-12-08,Yves Missi,NO,GS,13,7.0,7.0,1.5,0.1,2,5,0,0
+2026-12-08,Jeremiah Fears,NO,GS,25,18.0,5.0,5.2,1.5,14,4,3,2
+2026-12-08,Saddiq Bey,NO,GS,27,16.8,5.3,2.7,2.1,7,3,4,2
+2026-12-08,Trendon Watford,NO,GS,18,8.1,3.8,2.6,0.4,3,5,2,0
+2026-12-08,Derik Queen,NO,GS,15,10.6,6.3,3.0,0.4,7,4,2,0
+2026-12-08,Jordan Poole,NO,GS,21,13.6,2.1,3.2,2.3,13,1,3,3
+2026-12-08,Jalen Green,NO,GS,28,17.0,4.0,3.2,2.1,19,2,1,3
+2026-12-08,Bryce McGowens,NO,GS,15,7.0,1.9,1.3,0.8,10,1,0,2
