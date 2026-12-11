@@ -1,58 +1,58 @@
 {
  "pts": {
   "nombre": "Puntos",
-  "error_modelo": 4.81,
-  "error_media": 4.84,
-  "n": 6287,
+  "error_modelo": 4.8,
+  "error_media": 4.83,
+  "n": 6379,
   "escala_rango": 1.31
  },
  "reb": {
   "nombre": "Rebotes",
   "error_modelo": 1.91,
   "error_media": 1.95,
-  "n": 6287,
-  "escala_rango": 1.15
+  "n": 6379,
+  "escala_rango": 1.14
  },
  "ast": {
   "nombre": "Asistencias",
   "error_modelo": 1.42,
   "error_media": 1.43,
-  "n": 6287,
+  "n": 6379,
   "escala_rango": 1.12
  },
  "tri": {
   "nombre": "Triples",
   "error_modelo": 0.96,
   "error_media": 0.97,
-  "n": 6287,
+  "n": 6379,
   "escala_rango": 1.08
  },
  "tiros": {
   "nombre": "Tiros de campo",
   "error_modelo": 2.82,
   "error_media": 2.8,
-  "n": 6287,
+  "n": 6379,
   "escala_rango": 1.06
  },
  "rob": {
   "nombre": "Robos",
   "error_modelo": 0.75,
   "error_media": 0.77,
-  "n": 6287,
+  "n": 6379,
   "escala_rango": 1.04
  },
  "tap": {
   "nombre": "Tapones",
   "error_modelo": 0.55,
-  "error_media": 0.54,
-  "n": 6287,
+  "error_media": 0.55,
+  "n": 6379,
   "escala_rango": 0.85
  },
  "pra": {
   "nombre": "P+R+A",
   "error_modelo": 6.12,
-  "error_media": 6.18,
-  "n": 6287,
-  "escala_rango": 1.31
+  "error_media": 6.17,
+  "n": 6379,
+  "escala_rango": 1.3
  }
 }
