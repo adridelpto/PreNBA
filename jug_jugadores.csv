@@ -3,7 +3,7 @@ Nikola Jokic,DEN,27.4,36.6,
 Luka Doncic,LAL,25.2,36.5,Day-To-Day
 Shai Gilgeous-Alexander,OKC,26.2,34.3,
 Giannis Antetokounmpo,MIA,27.0,32.1,
-Victor Wembanyama,SA,25.3,31.3,
+Victor Wembanyama,SA,25.3,31.3,Day-To-Day
 Anthony Davis,WSH,21.9,34.6,
 Joel Embiid,PHI,23.6,31.9,
 Jayson Tatum,BOS,20.4,34.8,
@@ -34,10 +34,10 @@ Austin Reaves,LAL,16.4,36.0,
 Bam Adebayo,MIA,17.8,33.1,
 Damian Lillard,POR,19.5,29.9,Out
 Stephen Curry,GS,21.7,26.8,
-Kyrie Irving,DAL,18.5,31.4,
+Kyrie Irving,DAL,18.5,31.4,Day-To-Day
 Julius Randle,BKN,16.9,34.0,
 Pascal Siakam,IND,18.1,31.5,
-Tyrese Haliburton,IND,20.0,27.9,
+Tyrese Haliburton,IND,20.0,27.9,Day-To-Day
 Desmond Bane,ORL,16.2,34.4,
 Lauri Markkanen,UTAH,17.9,30.7,
 Deni Avdija,POR,16.8,32.5,
@@ -48,12 +48,12 @@ Chet Holmgren,OKC,18.0,30.0,Out
 Michael Porter Jr.,NO,15.9,33.9,
 Darius Garland,LAC,16.5,32.4,
 Ja Morant,POR,18.9,28.0,
-Zach LaVine,SAC,16.0,33.0,Out
+Zach LaVine,SAC,16.0,33.0,
 Keyonte George,UTAH,15.4,34.2,
 Jalen Duren,DET,18.5,28.2,Out
 Brandon Ingram,LAC,16.5,31.6,
-Trey Murphy III,BKN,15.7,32.9,
-De'Aaron Fox,SA,17.4,29.6,
+Trey Murphy III,BKN,15.7,32.9,Day-To-Day
+De'Aaron Fox,SA,17.4,29.6,Out
 Ty Jerome,MEM,17.6,29.2,Out
 RJ Barrett,TOR,15.4,33.3,
 Immanuel Quickley,TOR,15.7,32.5,
@@ -62,18 +62,18 @@ Amen Thompson,HOU,15.6,32.5,
 Jarrett Allen,CLE,18.0,28.1,
 Darius Acuff Jr.,SAC,13.7,36.9,
 Dejounte Murray,PHX,16.5,30.0,
-Paul George,BOS,16.1,30.5,
+Paul George,BOS,16.1,30.5,Day-To-Day
 Walker Kessler,LAL,15.4,31.8,
 Kon Knueppel,CHA,15.3,31.5,Out
 Stephon Castle,SA,15.4,31.0,
 Josh Giddey,CHI,16.3,28.7,
-Norman Powell,CHI,15.9,29.3,
-Dylan Harper,SA,15.5,30.0,
+Norman Powell,CHI,15.9,29.3,Out
+Dylan Harper,SA,15.5,30.0,Day-To-Day
 Onyeka Okongwu,ATL,14.9,31.2,
 Naz Reid,CHA,14.2,32.5,
 Kristaps Porzingis,GS,19.0,24.0,Out
 Brandin Podziemski,GS,13.8,33.0,
-OG Anunoby,NY,13.3,34.1,Day-To-Day
+OG Anunoby,NY,13.3,34.1,
 Yaxel Lendeborg,GS,14.2,31.9,
 Miles Bridges,PHX,15.5,28.9,
 Jonathan Kuminga,MIN,13.9,31.9,
@@ -117,7 +117,7 @@ Darryn Peterson,UTAH,12.7,31.2,
 Davion Mitchell,MIA,11.2,35.3,
 Cam Spencer,MEM,16.0,24.5,
 Daniss Jenkins,DET,12.5,31.3,
-Paul Reed,DET,15.5,25.2,Day-To-Day
+Paul Reed,DET,15.5,25.2,Out
 Daniel Gafford,DAL,16.6,23.4,
 Jalen Green,NO,14.1,27.5,
 Matas Buzelis,CHI,13.7,28.3,
@@ -143,8 +143,8 @@ Ace Bailey,UTAH,11.6,31.0,
 Jalen Suggs,ORL,12.7,28.1,
 Ryan Rollins,MIL,13.9,25.2,
 Quentin Grimes,LAL,12.2,28.6,
-Keegan Murray,SAC,10.9,31.8,
-Neemias Queta,BOS,14.5,23.6,
+Keegan Murray,SAC,10.9,31.8,Day-To-Day
+Neemias Queta,BOS,14.5,23.6,Day-To-Day
 Duncan Robinson,DET,11.5,29.7,
 Kel'el Ware,MIL,15.9,21.3,
 Dillon Brooks,PHX,11.4,29.7,
@@ -155,7 +155,7 @@ Collin Gillespie,PHX,13.2,25.3,
 Isaiah Joe,DET,13.4,24.8,
 Jared McCain,OKC,11.7,28.3,
 Tre Jones,CHI,16.0,20.4,
-Pelle Larsson,MIA,11.7,27.8,Day-To-Day
+Pelle Larsson,MIA,11.7,27.8,Out
 Jaxson Hayes,UTAH,13.6,23.9,
 Klay Thompson,MIA,13.2,24.6,
 Julian Champagnie,SA,11.7,27.7,
@@ -167,7 +167,7 @@ Peyton Watson,CLE,11.6,27.6,
 Tristan da Silva,ORL,10.8,29.6,
 Toumani Camara,POR,10.3,31.0,
 Aaron Nesmith,IND,11.1,28.5,
-Jordan Poole,BKN,14.4,21.9,
+Jordan Poole,BKN,14.4,21.9,Day-To-Day
 Sandro Mamukelashvili,LAL,14.8,21.3,
 Ja'Kobe Walter,TOR,10.1,31.1,
 Derrick Jones Jr.,LAC,11.2,28.0,
@@ -181,25 +181,25 @@ Cormac Ryan,MIL,12.3,24.6,
 Anfernee Simons,PHI,13.6,22.2,
 Brayden Burries,MIL,12.9,23.4,
 Nic Claxton,CHI,14.7,20.5,
-Terrence Shannon Jr.,MIN,12.1,24.8,
+Terrence Shannon Jr.,MIN,12.1,24.8,Out
 Tari Eason,HOU,12.7,23.5,
 Aday Mara,OKC,13.2,22.6,
-Collin Murray-Boyles,TOR,12.7,23.4,
+Collin Murray-Boyles,TOR,12.7,23.4,Day-To-Day
 Bradley Beal,LAC,14.6,20.2,Out
 Landry Shamet,NY,10.3,28.2,
 Mikel Brown Jr.,BKN,11.5,25.1,
-De'Anthony Melton,GS,12.4,23.2,Day-To-Day
+De'Anthony Melton,GS,12.4,23.2,
 Bobby Portis,MIA,15.1,19.0,
 Jaylen Wells,MEM,10.9,26.2,
 Jaylon Tyson,CLE,11.6,24.6,
-Draymond Green,GS,11.1,25.7,Day-To-Day
+Draymond Green,GS,11.1,25.7,Out
 Collin Sexton,LAL,16.2,17.6,
 Precious Achiuwa,SAC,12.4,22.9,
 Zach Edey,MEM,14.2,19.9,
 Jordan Miller,LAC,12.7,22.1,Out
 Danny Wolf,BKN,11.7,23.9,
 Quenton Jackson,IND,13.3,21.0,Out
-Meleek Thomas,CLE,12.2,22.8,Day-To-Day
+Meleek Thomas,CLE,12.2,22.8,
 Scoot Henderson,POR,11.1,24.9,
 Brice Sensabaugh,UTAH,13.5,20.4,
 Moritz Wagner,BKN,16.0,17.1,Out
@@ -210,7 +210,7 @@ Alex Caruso,OKC,12.1,21.8,
 Max Strus,LAC,10.8,24.4,
 Reed Sheppard,HOU,13.3,19.7,
 Jake LaRavia,LAL,10.2,25.6,
-Charles Bassey,GS,15.1,17.2,Day-To-Day
+Charles Bassey,GS,15.1,17.2,
 Bilal Coulibaly,WSH,10.6,24.5,
 Buddy Hield,CHI,12.9,20.1,
 Kenrich Williams,OKC,11.7,22.0,
@@ -226,7 +226,7 @@ Mo Bamba,UTAH,12.8,19.3,
 Cam Thomas,UTAH,14.7,16.8,
 Bones Hyland,MIN,14.6,16.9,
 Jordan Goodwin,PHX,11.9,20.7,
-Joan Beringer,MIN,13.7,17.9,Day-To-Day
+Joan Beringer,MIN,13.7,17.9,Out
 Brandon Williams,GS,15.5,15.8,
 Yves Missi,NO,11.6,21.1,
 Dean Wade,PHI,9.2,26.6,Out
@@ -263,16 +263,16 @@ Kingston Flemings,ATL,9.2,23.3,
 Jamison Battle,TOR,10.6,20.0,
 Caleb Martin,DAL,9.8,21.6,
 Devin Carter,BOS,11.5,18.4,
-Luke Kennard,PHX,12.3,17.2,Day-To-Day
-Javonte Green,DET,11.4,18.4,Day-To-Day
+Luke Kennard,PHX,12.3,17.2,Out
+Javonte Green,DET,11.4,18.4,Out
 Svi Mykhailiuk,UTAH,10.4,20.1,Out
-Jaylin Williams,OKC,12.2,17.1,Out
+Jaylin Williams,OKC,12.2,17.1,
 Tristan Vukcevic,WSH,15.2,13.7,Out
 Grant Williams,CHA,10.0,20.8,
 Jay Huff,IND,14.1,14.7,
 Taylor Hendricks,MEM,11.4,18.1,
 Nikola Vucevic,ORL,16.5,12.5,
-Luke Kornet,SA,13.6,15.0,Out
+Luke Kornet,SA,13.6,15.0,
 Allen Graves,TOR,10.5,19.4,
 Mario Hezonja,CLE,11.5,17.7,
 Santi Aldama,DAL,14.0,14.5,
@@ -309,7 +309,7 @@ Patrick Williams,CHI,9.3,19.6,
 Pete Nance,MIL,10.0,17.6,
 Clint Capela,HOU,14.9,11.8,
 Will Richard,GS,9.6,18.3,
-Leonard Miller,CHI,13.0,13.5,
+Leonard Miller,CHI,13.0,13.5,Day-To-Day
 Max Christie,DAL,10.2,17.2,
 Ronald Holland II,DET,10.8,16.2,
 Morez Johnson Jr.,DAL,9.8,17.8,
@@ -335,7 +335,7 @@ Chaney Johnson,BKN,10.0,15.9,
 Tim Hardaway Jr.,MIA,11.5,13.8,
 Braden Smith,IND,10.3,15.3,
 Marcus Sasser,DAL,11.4,13.8,
-Grant Nelson,BKN,10.3,15.2,Day-To-Day
+Grant Nelson,BKN,10.3,15.2,Out
 Olivier-Maxence Prosper,MEM,12.8,12.2,
 Adem Bona,PHI,10.6,14.7,
 Steven Adams,HOU,11.8,13.2,
@@ -377,7 +377,7 @@ Tyus Jones,DEN,12.6,10.2,
 Alijah Martin,TOR,10.2,12.6,
 Noah Penda,ORL,10.0,12.8,Out
 PJ Hall,CHA,11.4,11.2,
-Gary Trent Jr.,MIL,10.8,11.7,Day-To-Day
+Gary Trent Jr.,MIL,10.8,11.7,Out
 Bryce Hopkins,DEN,9.5,13.3,
 Asa Newell,ATL,11.4,11.0,Out
 Jonathan Isaac,ORL,12.5,10.0,Out
@@ -388,7 +388,7 @@ Carter Bryant,SA,9.1,13.4,
 Tidjane Salaun,CHA,9.6,12.7,
 Jordan Clarkson,NY,12.7,9.6,Out
 Jordan McLaughlin,SA,11.4,10.6,
-Craig Porter Jr.,CLE,11.6,10.3,Day-To-Day
+Craig Porter Jr.,CLE,11.6,10.3,
 Quinten Post,MEM,11.7,10.2,
 Sergio de Larrea,DAL,10.3,11.5,Out
 Jarred Vanderbilt,LAL,10.5,10.9,
@@ -426,7 +426,7 @@ Kyle Anderson,TOR,12.2,7.5,
 Kevon Looney,LAL,12.5,7.3,
 RayJ Dennis,ATL,10.0,8.8,
 Jahmai Mashack,MEM,7.8,11.1,
-Alex Morales,ORL,8.6,10.0,Day-To-Day
+Alex Morales,ORL,8.6,10.0,Out
 Ariel Hukporti,PHI,9.2,9.2,Out
 Nikola Topic,OKC,9.2,9.0,
 Rafael Castro,ATL,10.3,8.0,
@@ -482,7 +482,7 @@ Rayan Rupert,PHI,8.0,7.6,
 Cameron Carr,LAL,9.9,6.0,
 Ja'Kobi Gillespie,SA,10.1,5.8,
 Drake Powell,BKN,8.1,7.2,
-Julian Reese,NO,11.0,5.3,Day-To-Day
+Julian Reese,NO,11.0,5.3,
 Jamaree Bouyea,PHX,11.2,5.2,
 Jaden Bradley,TOR,10.2,5.5,
 Zack Austin,CLE,10.5,5.3,
@@ -527,4 +527,4 @@ DaRon Holmes II,DEN,10.8,2.5,
 Isaac Jones,DET,10.8,2.5,
 Bronny James,LAL,9.1,2.7,
 Tre Donaldson,MIA,9.7,2.0,
-Felix Okpara,WSH,10.3,1.7,Suspension
+Felix Okpara,WSH,10.3,1.7,
