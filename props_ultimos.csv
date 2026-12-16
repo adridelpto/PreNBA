@@ -1,22 +1,4 @@
 fecha,jugador,equipo,rival,min_real,pts_proy,reb_proy,ast_proy,tri_proy,pts_real,reb_real,ast_real,tri_real
-2026-12-13,Giannis Antetokounmpo,MIA,NY,33,27.0,10.7,5.5,0.4,23,17,7,1
-2026-12-13,Myron Gardner,MIA,NY,27,3.9,2.4,0.9,0.6,0,7,3,0
-2026-12-13,Bam Adebayo,MIA,NY,31,18.5,9.1,3.5,1.4,11,14,2,0
-2026-12-13,Klay Thompson,MIA,NY,22,13.1,2.5,1.9,3.3,15,1,0,3
-2026-12-13,Davion Mitchell,MIA,NY,38,11.9,2.9,7.3,1.7,15,1,7,1
-2026-12-13,Andrew Wiggins,MIA,NY,19,10.7,3.2,1.8,1.5,5,0,0,1
-2026-12-13,Bobby Portis,MIA,NY,15,9.0,4.9,1.2,1.3,12,7,0,4
-2026-12-13,Nikola Jovic,MIA,NY,17,5.8,2.5,1.8,0.9,6,4,1,2
-2026-12-13,Dru Smith,MIA,NY,10,3.0,1.3,1.3,0.3,0,1,0,0
-2026-12-13,Ryan Conwell,MIA,NY,28,8.5,2.3,1.7,1.7,17,4,0,4
-2026-12-13,Jaden McDaniels,MIN,PHX,30,15.4,5.5,2.9,1.4,11,4,4,1
-2026-12-13,Jonathan Kuminga,MIN,PHX,35,16.8,6.7,3.0,1.5,25,6,2,5
-2026-12-13,Rudy Gobert,MIN,PHX,35,10.7,11.0,1.8,0.1,12,9,6,0
-2026-12-13,Ayo Dosunmu,MIN,PHX,36,17.8,4.4,4.3,2.1,23,2,8,4
-2026-12-13,Bones Hyland,MIN,PHX,34,12.6,2.5,3.5,2.4,28,5,6,7
-2026-12-13,Trey Lyles,MIN,PHX,29,8.3,5.4,1.5,1.4,2,6,0,0
-2026-12-13,Johni Broome,MIN,PHX,13,2.3,1.4,0.5,0.2,5,3,0,0
-2026-12-13,Zyon Pullin,MIN,PHX,25,6.1,2.0,1.5,0.4,25,1,4,1
 2026-12-13,Dillon Brooks,PHX,MIN,31,16.9,3.7,1.8,2.1,28,4,1,3
 2026-12-13,Miles Bridges,PHX,MIN,29,15.3,6.0,2.9,1.6,26,6,2,2
 2026-12-13,Khaman Maluach,PHX,MIN,19,8.0,6.4,0.8,0.3,0,5,0,0
@@ -399,3 +381,21 @@ fecha,jugador,equipo,rival,min_real,pts_proy,reb_proy,ast_proy,tri_proy,pts_real
 2026-12-16,Peyton Watson,CLE,SA,21,11.5,4.5,2.0,1.2,10,2,0,0
 2026-12-16,Jaylon Tyson,CLE,SA,13,11.1,4.8,2.2,1.7,0,0,0,0
 2026-12-16,Meleek Thomas,CLE,SA,17,10.6,2.7,1.8,1.9,13,2,1,2
+2026-12-16,Aaron Gordon,DEN,POR,27,12.7,4.9,2.4,1.2,8,8,2,0
+2026-12-16,Cameron Johnson,DEN,POR,26,12.2,3.4,2.2,1.8,9,3,2,1
+2026-12-16,Nikola Jokic,DEN,POR,34,26.1,11.9,9.0,1.6,30,5,6,1
+2026-12-16,Jamal Murray,DEN,POR,33,23.5,4.2,5.7,2.7,20,2,2,2
+2026-12-16,Christian Braun,DEN,POR,32,13.2,4.7,2.4,1.2,9,7,1,1
+2026-12-16,Marvin Bagley III,DEN,POR,14,7.0,4.1,0.8,0.3,10,1,2,2
+2026-12-16,Trevon Brazile,DEN,POR,21,7.2,4.5,0.6,0.8,2,5,0,0
+2026-12-16,DeMar DeRozan,DEN,POR,22,12.1,2.1,2.4,0.4,17,4,1,1
+2026-12-16,Julian Strawther,DEN,POR,16,8.9,2.5,1.3,1.3,10,1,4,0
+2026-12-16,Ryan Nembhard,DEN,POR,15,5.7,1.9,3.7,0.6,5,2,3,1
+2026-12-16,Toumani Camara,POR,DEN,35,13.6,5.3,2.5,2.6,13,4,2,3
+2026-12-16,Deni Avdija,POR,DEN,37,23.7,7.5,6.6,2.1,25,3,6,1
+2026-12-16,Donovan Clingan,POR,DEN,27,12.5,12.0,2.4,1.0,13,8,3,0
+2026-12-16,Ja Morant,POR,DEN,34,21.2,3.7,7.5,1.6,21,7,4,1
+2026-12-16,Jayson Kent,POR,DEN,26,4.9,1.9,0.7,1.0,10,5,1,2
+2026-12-16,Robert Williams III,POR,DEN,15,6.6,6.4,1.2,0.2,0,7,0,0
+2026-12-16,Scoot Henderson,POR,DEN,29,13.8,3.1,4.0,1.8,11,4,2,2
+2026-12-16,Sidy Cissoko,POR,DEN,24,7.8,3.5,2.2,1.2,9,5,0,1

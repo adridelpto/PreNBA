@@ -381,3 +381,4 @@ fecha,local,visitante,prob_local,pts_local,pts_visit,acierto
 2026-12-15,UTAH,MIN,0.35,115,119,1
 2026-12-15,LAL,NO,0.824,111,103,1
 2026-12-16,CLE,SA,0.326,113,117,1
+2026-12-16,POR,DEN,0.646,111,120,0
