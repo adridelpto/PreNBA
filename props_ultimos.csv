@@ -1,23 +1,4 @@
 fecha,jugador,equipo,rival,min_real,pts_proy,reb_proy,ast_proy,tri_proy,pts_real,reb_real,ast_real,tri_real
-2026-12-13,De'Anthony Melton,GS,CLE,24,12.5,3.9,3.2,2.0,10,3,3,2
-2026-12-13,Brandon Williams,GS,CLE,13,9.6,2.1,2.7,0.5,2,0,0,0
-2026-12-13,Jarrett Allen,CLE,GS,24,15.1,9.2,2.1,0.1,4,3,0,0
-2026-12-13,Evan Mobley,CLE,GS,36,17.1,8.2,3.5,1.1,25,10,4,1
-2026-12-13,James Harden,CLE,GS,37,21.0,4.8,7.6,2.8,16,3,9,3
-2026-12-13,Donovan Mitchell,CLE,GS,37,26.8,4.7,5.8,3.1,38,4,4,6
-2026-12-13,Meleek Thomas,CLE,GS,21,11.3,2.7,1.9,2.0,6,3,2,0
-2026-12-13,Norchad Omier,CLE,GS,15,5.1,3.5,1.3,0.4,2,5,2,0
-2026-12-13,Sam Merrill,CLE,GS,28,9.8,2.5,2.1,2.3,6,4,2,0
-2026-12-13,Peyton Watson,CLE,GS,31,11.8,4.3,2.0,1.2,7,4,4,0
-2026-12-13,OG Anunoby,NY,MIA,26,17.6,5.3,2.4,2.4,21,8,1,7
-2026-12-13,Karl-Anthony Towns,NY,MIA,31,22.8,12.7,3.6,1.9,15,15,1,0
-2026-12-13,Josh Hart,NY,MIA,32,12.0,7.7,5.2,1.5,2,5,1,0
-2026-12-13,Mikal Bridges,NY,MIA,38,13.9,3.5,3.5,1.8,16,7,4,4
-2026-12-13,Jalen Brunson,NY,MIA,37,26.7,3.3,7.1,2.7,24,3,6,2
-2026-12-13,Mohamed Diawara,NY,MIA,11,5.2,2.2,1.3,1.0,3,0,2,1
-2026-12-13,Andre Drummond,NY,MIA,12,5.0,6.2,1.0,0.3,2,5,0,0
-2026-12-13,Landry Shamet,NY,MIA,26,12.3,2.5,2.0,2.7,3,2,1,1
-2026-12-13,Tyler Kolek,NY,MIA,17,3.8,1.4,2.6,0.6,11,1,4,1
 2026-12-13,Giannis Antetokounmpo,MIA,NY,33,27.0,10.7,5.5,0.4,23,17,7,1
 2026-12-13,Myron Gardner,MIA,NY,27,3.9,2.4,0.9,0.6,0,7,3,0
 2026-12-13,Bam Adebayo,MIA,NY,31,18.5,9.1,3.5,1.4,11,14,2,0
@@ -399,3 +380,22 @@ fecha,jugador,equipo,rival,min_real,pts_proy,reb_proy,ast_proy,tri_proy,pts_real
 2026-12-15,Ziaire Williams,LAL,NO,17,9.9,3.1,1.3,1.6,4,3,3,0
 2026-12-15,Adou Thiero,LAL,NO,11,2.4,1.3,0.6,0.2,3,1,1,0
 2026-12-15,Collin Sexton,LAL,NO,18,10.1,1.6,2.2,1.0,9,1,4,3
+2026-12-16,Julian Champagnie,SA,CLE,32,11.6,5.3,1.8,2.6,6,4,2,1
+2026-12-16,Carter Bryant,SA,CLE,26,6.7,3.7,1.2,1.3,5,3,3,1
+2026-12-16,Victor Wembanyama,SA,CLE,31,31.1,13.1,3.9,2.6,39,12,1,2
+2026-12-16,Devin Vassell,SA,CLE,36,15.3,4.3,3.1,2.6,16,2,0,2
+2026-12-16,Stephon Castle,SA,CLE,36,19.3,5.7,7.4,1.9,23,6,14,3
+2026-12-16,Tobias Harris,SA,CLE,22,11.2,4.4,2.1,1.1,11,6,2,1
+2026-12-16,Harrison Barnes,SA,CLE,13,5.8,1.6,1.0,1.0,4,2,1,1
+2026-12-16,Tarris Reed Jr.,SA,CLE,18,2.6,2.4,0.6,0.2,8,4,0,0
+2026-12-16,Jordan McLaughlin,SA,CLE,15,3.5,1.4,1.5,0.5,5,1,4,1
+2026-12-16,Ja'Kobi Gillespie,SA,CLE,11,4.8,1.4,1.2,0.8,0,1,2,0
+2026-12-16,Jarrett Allen,CLE,SA,32,13.9,9.0,1.9,0.1,15,12,2,0
+2026-12-16,Evan Mobley,CLE,SA,35,16.8,8.6,3.3,1.1,12,8,4,2
+2026-12-16,James Harden,CLE,SA,36,20.2,4.9,7.1,2.7,24,5,9,3
+2026-12-16,Donovan Mitchell,CLE,SA,36,26.0,4.8,5.4,3.1,23,6,7,2
+2026-12-16,Sam Merrill,CLE,SA,30,9.8,2.7,2.1,2.3,12,2,2,4
+2026-12-16,Norchad Omier,CLE,SA,15,4.8,3.7,1.3,0.4,4,5,0,0
+2026-12-16,Peyton Watson,CLE,SA,21,11.5,4.5,2.0,1.2,10,2,0,0
+2026-12-16,Jaylon Tyson,CLE,SA,13,11.1,4.8,2.2,1.7,0,0,0,0
+2026-12-16,Meleek Thomas,CLE,SA,17,10.6,2.7,1.8,1.9,13,2,1,2
