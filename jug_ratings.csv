@@ -1,31 +1,31 @@
 equipo,elo,elo_resultados,elo_plantilla,mejor_jugador,bajas
-SA,1629.6,1640.7,1615.4,Victor Wembanyama,"Jayden Quaintance, De'Aaron Fox, Keldon Johnson"
-LAL,1618.8,1625.5,1611.1,Luka Doncic,
-HOU,1606.6,1618.7,1592.5,Kevin Durant,
-BOS,1605.6,1650.3,1551.9,Jayson Tatum,
-MIA,1585.6,1565.6,1608.9,Giannis Antetokounmpo,
-DEN,1564.1,1513.2,1619.1,Nikola Jokic,
-CLE,1539.4,1467.6,1625.6,Donovan Mitchell,Nae'Qwan Tomlin
-MIN,1530.6,1575.5,1476.7,LaMelo Ball,"Anthony Edwards, Donte DiVincenzo, Joan Beringer"
-NY,1530.0,1505.4,1558.5,Jalen Brunson,"Miles McBride, Mohamed Diawara, Jordan Clarkson"
-PHI,1520.2,1489.6,1555.8,LeBron James,"Joel Embiid, Ariel Hukporti"
-OKC,1518.8,1525.2,1511.7,Shai Gilgeous-Alexander,"Alex Caruso, Ajay Mitchell, Jalen Williams, Thomas Sorber, Cason Wallace, Chet Holmgren"
-MEM,1511.8,1557.2,1455.6,Cedric Coward,"Karim Lopez, Quinten Post, Ty Jerome, GG Jackson, Richie Saunders"
-PHX,1511.7,1520.4,1501.6,Devin Booker,"Collin Gillespie, Koa Peat, Mark Williams"
-GS,1510.6,1500.9,1521.5,Stephen Curry,"De'Anthony Melton, Moses Moody, Jimmy Butler III, Kristaps Porzingis"
-IND,1507.1,1510.0,1503.9,Pascal Siakam,"Tyrese Haliburton, Quenton Jackson, Ben Sheppard"
-DAL,1505.5,1537.6,1470.8,Cooper Flagg,"Jett Howard, Sergio de Larrea, Tarik Biberovic, Kyrie Irving, Dereck Lively II, P.J. Washington"
-POR,1497.6,1520.6,1471.0,Ja Morant,"Damian Lillard, Vit Krejci, Shaedon Sharpe"
-CHI,1480.8,1470.0,1493.2,Norman Powell,Caleb Wilson
-ORL,1480.3,1527.5,1427.4,Desmond Bane,"Paolo Banchero, Franz Wagner, Goga Bitadze, Noah Penda, Jonathan Isaac, Izaiyah Nelson"
-DET,1477.1,1535.8,1411.3,Ausar Thompson,"Jalen Duren, Cade Cunningham, Taurean Prince"
-WSH,1476.7,1406.1,1558.7,Anthony Davis,"Tristan Vukcevic, Justin Champagnie, Jamir Watkins"
-UTAH,1468.8,1404.5,1546.0,Lauri Markkanen,"Darryn Peterson, Josh Green"
-BKN,1456.0,1464.0,1446.6,Julius Randle,Nolan Traore
-ATL,1453.2,1538.3,1358.0,Onyeka Okongwu,"Aaron Wiggins, Mouhamed Gueye, CJ McCollum, Jalen Johnson, Asa Newell, Henri Veesaar"
-TOR,1439.6,1477.3,1397.4,RJ Barrett,"Trayce Jackson-Davis, Scottie Barnes, Kawhi Leonard"
-NO,1438.9,1377.3,1515.3,Zion Williamson,"Bennedict Mathurin, Karlo Matkovic"
-CHA,1408.3,1432.5,1381.1,Naz Reid,Kon Knueppel
-LAC,1404.9,1360.2,1455.1,Darius Garland,"Bradley Beal, Jordan Miller"
-SAC,1390.8,1338.2,1449.8,Domantas Sabonis,"Keegan Murray, Ben Simmons"
-MIL,1328.4,1344.5,1308.4,Kel'el Ware,"Caris LeVert, Kyle Kuzma, Jaime Jaquez Jr., Tyler Herro, Myles Turner"
+SA,1629.7,1640.7,1615.6,Victor Wembanyama,"Jayden Quaintance, De'Aaron Fox, Keldon Johnson"
+HOU,1619.5,1618.7,1620.4,Kevin Durant,Jabari Smith Jr.
+LAL,1618.9,1625.5,1611.3,Luka Doncic,
+BOS,1605.7,1650.3,1552.2,Jayson Tatum,Amari Williams
+MIA,1585.8,1565.6,1609.2,Giannis Antetokounmpo,
+DEN,1566.9,1513.2,1624.8,Nikola Jokic,Trevon Brazile
+NY,1548.0,1505.4,1597.3,Jalen Brunson,"Miles McBride, Landry Shamet, Mohamed Diawara, Jordan Clarkson"
+CLE,1539.5,1467.6,1625.8,Donovan Mitchell,Nae'Qwan Tomlin
+MIN,1530.6,1575.5,1476.9,LaMelo Ball,"Anthony Edwards, Donte DiVincenzo, Joan Beringer"
+PHX,1521.8,1520.4,1523.4,Devin Booker,"Dillon Brooks, Koa Peat, Collin Gillespie, Mark Williams"
+GS,1512.1,1489.2,1538.7,Stephen Curry,"De'Anthony Melton, Draymond Green, Moses Moody, Jimmy Butler III, Kristaps Porzingis"
+MEM,1511.9,1557.2,1455.7,Cedric Coward,"Quinten Post, Karim Lopez, Ty Jerome, GG Jackson, Richie Saunders"
+OKC,1511.4,1512.4,1510.1,Shai Gilgeous-Alexander,"Alex Caruso, Ajay Mitchell, Jalen Williams, Thomas Sorber, Cason Wallace, Chet Holmgren"
+DAL,1509.8,1549.3,1465.6,Cooper Flagg,"Tarik Biberovic, Jett Howard, Kyrie Irving, Dereck Lively II, P.J. Washington"
+IND,1507.3,1510.0,1504.1,Pascal Siakam,"Tyrese Haliburton, Quenton Jackson, Ben Sheppard"
+POR,1497.7,1520.6,1471.1,Ja Morant,"Damian Lillard, Vit Krejci, Shaedon Sharpe"
+DET,1486.5,1548.6,1414.6,Ausar Thompson,"Jalen Duren, Cade Cunningham, Taurean Prince"
+WSH,1481.0,1414.5,1560.7,Anthony Davis,"Tristan Vukcevic, Justin Champagnie, Jamir Watkins"
+ORL,1480.4,1527.5,1427.7,Desmond Bane,"Franz Wagner, Paolo Banchero, Goga Bitadze, Noah Penda, Jonathan Isaac, Izaiyah Nelson"
+PHI,1476.0,1489.6,1460.3,Tyrese Maxey,"LeBron James, Joel Embiid, Ariel Hukporti"
+CHI,1470.5,1470.0,1471.1,Norman Powell,"Caleb Wilson, Jalen Smith"
+UTAH,1469.0,1404.5,1546.4,Lauri Markkanen,"Josh Green, Darryn Peterson"
+BKN,1456.0,1464.0,1446.8,Julius Randle,Nolan Traore
+ATL,1453.3,1538.3,1358.1,Onyeka Okongwu,"Aaron Wiggins, Mouhamed Gueye, CJ McCollum, Jalen Johnson, Asa Newell, Henri Veesaar"
+NO,1439.0,1377.3,1515.6,Zion Williamson,"Karlo Matkovic, Bennedict Mathurin"
+TOR,1435.3,1468.8,1396.5,Immanuel Quickley,"Trayce Jackson-Davis, Scottie Barnes, Kawhi Leonard"
+CHA,1402.6,1432.5,1369.2,Naz Reid,"Moussa Diabate, Kon Knueppel"
+LAC,1402.4,1360.2,1449.7,Darius Garland,"Isaiah Jackson, Keaton Wagler, Bradley Beal, Jordan Miller"
+SAC,1390.9,1338.2,1450.0,Domantas Sabonis,"Keegan Murray, Ben Simmons"
+MIL,1338.6,1344.5,1331.3,Kyle Kuzma,"Tyler Herro, Caris LeVert, Jaime Jaquez Jr., Myles Turner"

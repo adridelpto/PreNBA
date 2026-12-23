@@ -1,58 +1,4 @@
 fecha,jugador,equipo,rival,min_real,pts_proy,reb_proy,ast_proy,tri_proy,pts_real,reb_real,ast_real,tri_real
-2026-12-20,Moussa Cisse,DAL,CHI,10,1.9,1.9,0.2,0.1,3,6,1,0
-2026-12-20,Max Christie,DAL,CHI,12,5.6,1.7,0.9,0.9,3,2,0,0
-2026-12-20,Walter Clayton Jr.,DAL,CHI,19,5.5,1.5,2.5,0.8,14,0,2,2
-2026-12-20,Ziaire Williams,LAL,DEN,32,8.8,2.7,1.2,1.5,14,6,3,3
-2026-12-20,Jake LaRavia,LAL,DEN,37,8.7,4.6,2.4,1.1,13,2,1,2
-2026-12-20,Walker Kessler,LAL,DEN,35,13.2,11.8,2.3,0.3,12,13,0,0
-2026-12-20,Austin Reaves,LAL,DEN,36,24.5,4.9,6.1,2.7,27,4,8,4
-2026-12-20,Quentin Grimes,LAL,DEN,37,15.0,4.1,3.6,2.1,25,3,7,2
-2026-12-20,Jarred Vanderbilt,LAL,DEN,11,2.3,2.4,0.7,0.2,0,5,1,0
-2026-12-20,Sandro Mamukelashvili,LAL,DEN,19,8.8,3.9,1.6,1.2,6,6,2,0
-2026-12-20,Collin Sexton,LAL,DEN,23,10.4,1.7,2.4,1.1,14,2,4,0
-2026-12-20,Cameron Johnson,DEN,LAL,29,11.5,3.2,2.3,1.8,14,5,0,2
-2026-12-20,Rui Hachimura,DEN,LAL,33,12.1,4.3,1.2,1.8,9,6,0,1
-2026-12-20,Nikola Jokic,DEN,LAL,37,26.2,11.5,10.0,1.7,18,4,7,1
-2026-12-20,Jamal Murray,DEN,LAL,39,23.9,4.2,6.4,3.0,29,7,10,3
-2026-12-20,Christian Braun,DEN,LAL,33,13.1,4.7,2.7,1.2,9,5,4,2
-2026-12-20,Derrick Jones Jr.,DEN,LAL,21,11.0,3.9,1.3,1.3,12,3,1,2
-2026-12-20,Marvin Bagley III,DEN,LAL,11,7.1,4.0,0.9,0.3,6,2,0,0
-2026-12-20,DeMar DeRozan,DEN,LAL,13,13.1,2.3,2.9,0.5,4,4,1,0
-2026-12-20,Kris Dunn,DEN,LAL,16,5.6,2.8,2.9,0.7,5,1,2,1
-2026-12-20,Anthony Davis,WSH,BKN,35,24.9,11.0,3.2,0.7,23,9,3,0
-2026-12-20,AJ Dybantsa,WSH,BKN,37,17.4,6.9,3.1,1.3,10,9,6,0
-2026-12-20,Kyshawn George,WSH,BKN,33,15.7,5.1,4.3,2.3,18,3,1,3
-2026-12-20,Alex Sarr,WSH,BKN,28,13.6,6.3,2.3,1.3,11,9,2,2
-2026-12-20,Trae Young,WSH,BKN,37,20.5,2.7,9.8,2.5,21,3,9,5
-2026-12-20,Khris Middleton,WSH,BKN,13,6.2,2.1,1.8,0.7,2,3,0,0
-2026-12-20,Bub Carrington,WSH,BKN,15,4.8,1.5,2.0,0.9,8,2,0,2
-2026-12-20,Bilal Coulibaly,WSH,BKN,17,8.4,3.3,1.8,0.8,2,2,1,0
-2026-12-20,Will Riley,WSH,BKN,22,8.2,2.1,1.5,0.9,4,1,0,0
-2026-12-20,Julius Randle,BKN,WSH,38,22.7,7.5,5.5,1.7,15,8,8,2
-2026-12-20,Trey Murphy III,BKN,WSH,33,19.6,5.4,3.6,2.9,22,0,2,5
-2026-12-20,Danny Wolf,BKN,WSH,21,10.8,6.2,2.8,1.8,5,3,1,1
-2026-12-20,Day'Ron Sharpe,BKN,WSH,27,12.0,9.9,4.0,0.4,11,6,2,1
-2026-12-20,Mikel Brown Jr.,BKN,WSH,32,16.6,3.0,4.5,2.8,20,8,4,4
-2026-12-20,Moritz Wagner,BKN,WSH,13,8.6,3.5,1.2,0.8,5,6,4,0
-2026-12-20,Jordan Poole,BKN,WSH,16,11.4,1.8,2.7,1.9,3,1,1,1
-2026-12-20,Keon Ellis,BKN,WSH,18,5.2,1.7,1.1,1.0,3,0,0,0
-2026-12-20,Egor Demin,BKN,WSH,25,9.5,2.7,3.0,1.9,17,6,4,5
-2026-12-20,Kevin Durant,HOU,TOR,35,23.0,5.0,4.0,1.9,21,1,2,1
-2026-12-20,Jabari Smith Jr.,HOU,TOR,12,14.1,6.2,1.6,1.9,6,4,1,0
-2026-12-20,Alperen Sengun,HOU,TOR,36,20.2,8.9,5.8,0.6,26,10,7,2
-2026-12-20,Fred VanVleet,HOU,TOR,34,11.6,2.9,4.7,2.1,22,3,3,6
-2026-12-20,Amen Thompson,HOU,TOR,31,15.6,6.8,3.9,0.4,4,8,1,1
-2026-12-20,Tari Eason,HOU,TOR,28,10.9,5.9,1.5,1.3,13,3,2,3
-2026-12-20,Clint Capela,HOU,TOR,10,3.4,3.5,0.6,0.0,4,9,0,0
-2026-12-20,Marcus Smart,HOU,TOR,21,8.0,2.4,2.6,1.2,4,6,2,0
-2026-12-20,Reed Sheppard,HOU,TOR,20,9.2,2.0,2.3,1.8,6,2,3,2
-2026-12-20,RJ Barrett,TOR,HOU,36,20.2,5.5,4.0,1.7,16,9,4,0
-2026-12-20,Collin Murray-Boyles,TOR,HOU,31,9.6,4.9,1.9,0.4,20,8,6,0
-2026-12-20,Allen Graves,TOR,HOU,30,7.0,3.8,1.0,0.9,4,6,1,0
-2026-12-20,Immanuel Quickley,TOR,HOU,29,17.1,3.9,6.2,2.5,18,1,7,4
-2026-12-20,Jamal Shead,TOR,HOU,27,7.2,1.7,5.0,1.0,11,0,5,1
-2026-12-20,Jamison Battle,TOR,HOU,22,9.7,3.4,1.0,2.0,10,6,1,2
-2026-12-20,Nate Bittle,TOR,HOU,12,3.3,1.3,0.8,0.4,6,4,1,0
 2026-12-20,Ja'Kobe Walter,TOR,HOU,32,11.9,3.9,2.1,2.1,17,3,2,3
 2026-12-20,Alijah Martin,TOR,HOU,15,5.3,2.0,1.0,0.6,6,5,1,1
 2026-12-20,Miles Bridges,PHX,MEM,38,16.0,5.9,3.0,1.8,19,6,1,2
@@ -399,3 +345,57 @@ fecha,jugador,equipo,rival,min_real,pts_proy,reb_proy,ast_proy,tri_proy,pts_real
 2026-12-22,Max Strus,LAC,DEN,20,9.7,4.5,3.0,2.3,5,4,1,1
 2026-12-22,Jalen Pickett,LAC,DEN,23,2.0,0.8,0.9,0.4,5,0,5,1
 2026-12-22,Gradey Dick,LAC,DEN,19,6.1,1.9,0.8,0.8,2,11,3,0
+2026-12-23,RJ Barrett,TOR,WSH,33,20.7,6.2,4.5,1.8,9,5,3,1
+2026-12-23,Collin Murray-Boyles,TOR,WSH,35,10.3,5.7,2.2,0.5,22,11,4,1
+2026-12-23,Allen Graves,TOR,WSH,24,7.7,4.6,1.2,1.0,2,4,0,0
+2026-12-23,Immanuel Quickley,TOR,WSH,35,17.3,4.2,6.8,2.7,40,3,6,4
+2026-12-23,Jamal Shead,TOR,WSH,33,7.7,2.0,5.9,1.1,8,5,4,0
+2026-12-23,Jamison Battle,TOR,WSH,24,9.7,3.7,1.0,2.1,11,3,0,3
+2026-12-23,Ja'Kobe Walter,TOR,WSH,31,12.4,4.4,2.3,2.3,5,5,2,1
+2026-12-23,Alijah Martin,TOR,WSH,16,6.0,2.5,1.2,0.8,3,4,0,1
+2026-12-23,Anthony Davis,WSH,TOR,33,23.7,11.0,2.9,0.6,15,16,1,1
+2026-12-23,AJ Dybantsa,WSH,TOR,35,16.8,7.2,3.0,1.1,23,6,5,1
+2026-12-23,Kyshawn George,WSH,TOR,37,15.1,5.1,4.0,2.1,23,5,3,2
+2026-12-23,Alex Sarr,WSH,TOR,27,13.1,6.4,2.2,1.2,12,5,1,2
+2026-12-23,Trae Young,WSH,TOR,34,20.2,2.8,9.3,2.4,12,4,11,1
+2026-12-23,Bilal Coulibaly,WSH,TOR,26,7.8,3.2,1.6,0.7,8,2,0,1
+2026-12-23,Will Riley,WSH,TOR,26,8.3,2.3,1.5,0.8,13,4,2,1
+2026-12-23,Tre Johnson,WSH,TOR,13,8.2,1.9,1.2,1.3,3,2,0,1
+2026-12-23,Duncan Robinson,DET,OKC,33,14.2,2.9,2.5,3.6,22,5,2,5
+2026-12-23,John Collins,DET,OKC,31,13.9,6.0,1.2,1.6,17,5,0,3
+2026-12-23,Isaiah Joe,DET,OKC,30,14.6,3.5,2.3,3.7,14,0,8,4
+2026-12-23,Ausar Thompson,DET,OKC,31,11.8,7.4,4.1,0.2,12,5,13,0
+2026-12-23,Daniss Jenkins,DET,OKC,36,15.2,3.8,5.3,2.3,21,5,6,5
+2026-12-23,Paul Reed,DET,OKC,21,11.0,6.7,2.0,0.4,12,8,2,0
+2026-12-23,Ronald Holland II,DET,OKC,12,7.1,3.5,1.3,0.7,9,2,1,1
+2026-12-23,Kevin Huerter,DET,OKC,25,10.9,3.7,2.9,1.9,8,3,2,0
+2026-12-23,Ebuka Okorie,DET,OKC,12,6.9,1.5,1.4,0.6,6,0,1,0
+2026-12-23,Isaiah Hartenstein,OKC,DET,34,9.8,11.3,3.6,0.1,19,12,2,2
+2026-12-23,Kenrich Williams,OKC,DET,26,9.9,5.3,2.0,1.4,14,2,0,2
+2026-12-23,Shai Gilgeous-Alexander,OKC,DET,36,30.5,4.8,5.8,1.8,31,2,4,1
+2026-12-23,Jared McCain,OKC,DET,31,14.9,3.5,2.1,2.3,15,4,2,2
+2026-12-23,Bennett Stirtz,OKC,DET,25,9.9,2.5,1.9,1.9,5,2,3,1
+2026-12-23,Aday Mara,OKC,DET,30,11.8,8.3,2.1,0.2,16,7,6,0
+2026-12-23,Nique Clifford,OKC,DET,20,4.2,2.1,1.0,0.4,12,1,2,2
+2026-12-23,Josh Dix,OKC,DET,16,3.9,2.0,1.0,0.5,0,5,2,0
+2026-12-23,Nikola Topic,OKC,DET,17,4.7,1.8,2.0,0.4,5,2,3,1
+2026-12-23,Caleb Martin,DAL,GS,26,7.3,3.8,2.6,0.9,16,1,4,4
+2026-12-23,Daniel Gafford,DAL,GS,33,12.2,7.3,1.8,0.2,13,13,6,1
+2026-12-23,Morez Johnson Jr.,DAL,GS,31,8.1,5.1,2.0,0.4,16,13,2,0
+2026-12-23,Cooper Flagg,DAL,GS,37,24.6,7.0,6.3,1.3,29,8,7,3
+2026-12-23,Zaccharie Risacher,DAL,GS,29,10.8,4.0,1.4,1.4,20,2,2,2
+2026-12-23,Naji Marshall,DAL,GS,12,11.4,3.4,2.8,0.8,3,0,1,1
+2026-12-23,Santi Aldama,DAL,GS,19,10.0,4.7,2.2,1.3,6,3,3,0
+2026-12-23,Max Christie,DAL,GS,30,5.1,1.5,0.9,0.9,22,2,3,6
+2026-12-23,Walter Clayton Jr.,DAL,GS,17,6.1,1.6,2.9,0.9,3,1,5,1
+2026-12-23,Malevy Leons,GS,DAL,14,1.7,1.0,0.4,0.1,2,3,0,0
+2026-12-23,Gui Santos,GS,DAL,27,9.5,4.4,2.5,1.2,18,3,3,4
+2026-12-23,Yaxel Lendeborg,GS,DAL,33,18.5,7.0,4.0,1.8,13,4,6,1
+2026-12-23,Charles Bassey,GS,DAL,30,10.1,7.2,1.4,0.1,13,13,2,0
+2026-12-23,Brandin Podziemski,GS,DAL,33,16.0,5.7,4.2,2.4,29,4,11,7
+2026-12-23,Georges Niang,GS,DAL,15,6.8,2.5,1.3,1.3,11,2,3,1
+2026-12-23,Graham Ike,GS,DAL,18,3.1,1.5,0.8,0.3,4,2,4,0
+2026-12-23,Gary Payton II,GS,DAL,13,7.0,3.2,1.5,0.5,4,3,1,0
+2026-12-23,Brandon Williams,GS,DAL,16,9.7,2.1,2.6,0.5,4,1,3,0
+2026-12-23,LJ Cryer,GS,DAL,15,5.1,0.9,1.0,1.2,5,2,1,1
+2026-12-23,Will Richard,GS,DAL,25,5.4,2.1,1.1,0.9,15,2,1,1
